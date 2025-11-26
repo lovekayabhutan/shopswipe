@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thrift Shop - ShopSwipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">  <!-- Ensures consistent width -->
+    <header>
+      <div class="logo">ShopSwipe</div>
+      <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="thrift">
+      <h2>All Thrift Products</h2>
+      <div class="thrift-products" id="allThrift">
+        <div class="thrift-item" data-name="Vintage Denim Jacket" data-price="₹499" data-desc="Classic vintage jacket for a retro vibe.">
+          <img src="https://i.pinimg.com/1200x/0c/53/b5/0c53b5b5705fa7740d4df2e32986a14f.jpg" alt="Vintage Denim Jacket" loading="lazy">
+          <p>Vintage Denim Jacket ₹499</p>
+        </div>
+        <div class="thrift-item" data-name="Retro Hoodie" data-price="₹399" data-desc="Comfortable retro hoodie for casual days.">
+          <img src="https://i.pinimg.com/1200x/84/56/97/845697735159598a79b7753c6b6df500.jpg" alt="Retro Hoodie" loading="lazy">
+          <p>Retro Hoodie ₹399</p>
+        </div>
+        <div class="thrift-item" data-name="Classic Shirt" data-price="₹299" data-desc="Timeless classic shirt for everyday wear.">
+          <img src="https://i.pinimg.com/1200x/9d/b3/99/9db399b3494428f3a047788414e139dc.jpg" alt="Classic Shirt" loading="lazy">
+          <p>Classic Shirt ₹299</p>
+        </div>
+        <div class="thrift-item" data-name="Floral Dress" data-price="₹449" data-desc="Elegant floral dress for special occasions.">
+          <img src="https://i.pinimg.com/1200x/01/1a/1c/011a1c4d666a69651fb1bfec37f56ff6.jpg" alt="Floral Dress" loading="lazy">
+          <p>Floral Dress ₹449</p>
+        </div>
+        <!-- Add more thrift items as needed -->
+      </div>
+    </section>
+  </div>  <!-- End of container -->
+
+  <!-- Expanded Product Modal (Added for expansion feature) -->
+  <div class="product-expanded hidden" id="productExpanded">
+    <button class="close-btn" id="closeExpanded" aria-label="Close modal">✖</button>
+    <img id="expandedImg" src="" alt="Product image">
+    <h3 id="expandedName"></h3>
+    <p id="expandedPrice"></p>
+    <p id="expandedDesc"></p>
+    <p>Available Sizes: S, M, L, XL</p>
+    <p>Reviews: ★★★★☆</p>
+    <div class="modal-buttons">
+      <button id="addToCartBtn" class="modal-btn cart-btn">Add to Cart</button>
+      <button id="addToWishlistBtn" class="modal-btn wishlist-btn">Add to Wishlist</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

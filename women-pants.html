@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Men's Pants - ShopSwipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">  <!-- Ensures consistent width -->
+    <header>
+      <div class="logo">ShopSwipe</div>
+      <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <section class="category-page">
+      <h2>Men’s Pants</h2>
+      <div class="product-grid">
+        <div class="product-card" data-name="Chinos" data-price="₹899" data-desc="Comfortable chinos for everyday wear.">
+          <img src="https://i.pinimg.com/736x/fc/71/7e/fc717e9837f10f231326eca0560b747a.jpg" alt="Chinos" loading="lazy">
+          <p>Chinos ₹899</p>
+        </div>
+        <div class="product-card" data-name="Formal Trousers" data-price="₹999" data-desc="Elegant formal trousers for office or events.">
+          <img src="https://i.pinimg.com/1200x/35/bf/1e/35bf1e1f2dbd5950be5f2179bb622dff.jpg" alt="Formal Trousers" loading="lazy">
+          <p>Formal Trousers ₹999</p>
+        </div>
+        <div class="product-card" data-name="Casual Joggers" data-price="₹749" data-desc="Relaxed joggers for casual days.">
+          <img src="https://i.pinimg.com/736x/fb/f0/df/fbf0dff8fcf818a2a70b78de4c7aab2e.jpg" alt="Casual Joggers" loading="lazy">
+          <p>Casual Joggers ₹749</p>
+        </div>
+      </div>
+    </section>
+  </div>  <!-- End of container -->
+
+  <!-- Expanded Product Modal (Added for expansion feature) -->
+  <div class="product-expanded hidden" id="productExpanded">
+    <button class="close-btn" id="closeExpanded" aria-label="Close modal">✖</button>
+    <img id="expandedImg" src="" alt="Product image">
+    <h3 id="expandedName"></h3>
+    <p id="expandedPrice"></p>
+    <p id="expandedDesc"></p>
+    <p>Available Sizes: S, M, L, XL</p>
+    <p>Reviews: ★★★★☆</p>
+    <div class="modal-buttons">
+      <button id="addToCartBtn" class="modal-btn cart-btn">Add to Cart</button>
+      <button id="addToWishlistBtn" class="modal-btn wishlist-btn">Add to Wishlist</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

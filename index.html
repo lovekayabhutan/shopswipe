@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSwipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="logo">ShopSwipe</div>
+      <div class="icons">
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search items..." aria-label="Search products" />
+          <button id="searchButton" aria-label="Search">🔍</button>
+          <button id="clearSearchButton" aria-label="Clear search">✖</button>
+        </div>
+        <i class="icon wishlist-icon" id="wishlistIcon" aria-label="Wishlist">❤️ <span id="wishlistCount">(0)</span></i>
+        <i class="icon cart-icon" id="cartIcon" aria-label="Cart">🛒 <span id="cartCount">(0)</span></i>
+        <i class="icon" aria-label="Profile">👤</i>
+      </div>
+    </header>
+
+    <!-- Top Picks Section -->
+    <section class="top-picks">
+      <h2>Top Picks</h2>
+      <div class="categories" id="categoriesContainer">
+        <a href="collage.html" class="category-card" data-name="College Outfits" data-price="₹1299" data-desc="Fresh looks for campus. Perfect for students.">
+          <div class="card-content">
+            <h3>College Outfits</h3>
+            <p>Fresh looks for campus.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+        <a href="casual.html" class="category-card" data-name="Casual Date" data-price="₹1499" data-desc="Chic and effortless styles for dates.">
+          <div class="card-content">
+            <h3>Casual Date</h3>
+            <p>Chic and effortless styles.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+        <a href="concert.html" class="category-card" data-name="Concert Vibes" data-price="₹1399" data-desc="Dress for the music with trendy outfits.">
+          <div class="card-content">
+            <h3>Concert Vibes</h3>
+            <p>Dress for the music.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+        <a href="footware.html" class="category-card" data-name="Footwear" data-price="₹999" data-desc="Step up your style with comfortable shoes.">
+          <div class="card-content">
+            <h3>Footwear</h3>
+            <p>Step up your style.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+        <a href="co-ords.html" class="category-card" data-name="Co-ords" data-price="₹1199" data-desc="Perfectly matched sets for any occasion.">
+          <div class="card-content">
+            <h3>Co-ords</h3>
+            <p>Perfectly matched sets.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+        <a href="accessories.html" class="category-card" data-name="Accessories" data-price="₹799" data-desc="The perfect finishing touch to your look.">
+          <div class="card-content">
+            <h3>Accessories</h3>
+            <p>The perfect finishing touch.</p>
+            <button class="shop-btn">SHOP NOW</button>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Thrifting Section -->
+    <section class="thrift">
+      <h2>Thrifting</h2>
+      <div class="thrift-products" id="thriftPreview">
+        <div class="thrift-item" data-name="Vintage Denim Jacket" data-price="₹499" data-desc="Classic vintage jacket for a retro vibe.">
+          <img src="https://i.pinimg.com/1200x/0c/53/b5/0c53b5b5705fa7740d4df2e32986a14f.jpg" alt="Vintage Denim Jacket" loading="lazy">
+          <p>Vintage Denim Jacket ₹499</p>
+        </div>
+        <div class="thrift-item" data-name="Retro Hoodie" data-price="₹399" data-desc="Comfortable retro hoodie for casual days.">
+          <img src="https://i.pinimg.com/1200x/84/56/97/845697735159598a79b7753c6b6df500.jpg" alt="Retro Hoodie" loading="lazy">
+          <p>Retro Hoodie ₹399</p>
+        </div>
+        <div class="thrift-item" data-name="Classic Shirt" data-price="₹299" data-desc="Timeless classic shirt for everyday wear.">
+          <img src="https://i.pinimg.com/1200x/9d/b3/99/9db399b3494428f3a047788414e139dc.jpg" alt="Classic Shirt" loading="lazy">
+          <p>Classic Shirt ₹299</p>
+        </div>
+        <div class="thrift-item" data-name="Floral Dress" data-price="₹449" data-desc="Elegant floral dress for special occasions.">
+          <img src="https://i.pinimg.com/1200x/01/1a/1c/011a1c4d666a69651fb1bfec37f56ff6.jpg" alt="Floral Dress" loading="lazy">
+          <p>Floral Dress ₹449</p>
+        </div>
+      </div>
+      <div class="shop-now-container">
+        <a href="thrift.html" class="shop-now-btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Men/Women Toggle Section -->
+    <section class="gender-section">
+      <h2 class="gender-heading">Shop by Gender</h2>
+      <div class="gender-container">
+        <div class="gender-buttons">
+          <button id="menBtn" class="gender-btn active men" aria-pressed="true" aria-label="Shop men's categories">
+            <span class="btn-icon">👨</span>
+            <span class="btn-text">Men</span>
+          </button>
+          <button id="womenBtn" class="gender-btn" aria-pressed="false" aria-label="Shop women's categories">
+            <span class="btn-icon">👩</span>
+            <span class="btn-text">Women</span>
+          </button>
+        </div>
+        <div class="category-list">
+          <div id="menCategories" class="category-group">
+            <a href="men-dress.html" class="category-link" aria-label="Men's Dress Shirts">
+              <span class="link-icon">👔</span>
+              <span class="link-text">Dress Shirts</span>
+            </a>
+            <a href="men-pants.html" class="category-link" aria-label="Men's Pants">
+              <span class="link-icon">👖</span>
+              <span class="link-text">Pants</span>
+            </a>
+            <a href="men-tshirts.html" class="category-link" aria-label="Men's T-Shirts">
+              <span class="link-icon">👕</span>
+              <span class="link-text">T-Shirts</span>
+            </a>
+            <a href="men-footwear.html" class="category-link" aria-label="Men's Footwear">
+              <span class="link-icon">👟</span>
+              <span class="link-text">Footwear</span>
+            </a>
+            <a href="men-accessories.html" class="category-link" aria-label="Men's Accessories">
+              <span class="link-icon">🕶️</span>
+              <span class="link-text">Accessories</span>
+            </a>
+          </div>
+          <div id="womenCategories" class="category-group hidden">
+            <a href="women-dress.html" class="category-link" aria-label="Women's Dresses">
+              <span class="link-icon">👗</span>
+              <span class="link-text">Dresses</span>
+            </a>
+            <a href="women-pants.html" class="category-link" aria-label="Women's Pants">
+              <span class="link-icon">👖</span>
+              <span class="link-text">Pants</span>
+            </a>
+            <a href="women-tops.html" class="category-link" aria-label="Women's Tops">
+              <span class="link-icon">👚</span>
+              <span class="link-text">Tops</span>
+            </a>
+            <a href="women-footwear.html" class="category-link" aria-label="Women's Footwear">
+              <span class="link-icon">👠</span>
+              <span class="link-text">Footwear</span>
+            </a>
+            <a href="women-accessories.html" class="category-link" aria-label="Women's Accessories">
+              <span class="link-icon">💍</span>
+              <span class="link-text">Accessories</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- You Might Also Like Section -->
+    <section class="suggestions">
+      <h2>You Might Also Like</h2>
+      <div class="product-grid" id="productGrid">
+        <div class="product-card" data-name="Brown Jacket" data-price="₹999" data-desc="Stylish brown jacket perfect for casual outings.">
+          <img src="https://i.pinimg.com/1200x/49/53/50/4953506a78edac86ec622f0d9c003b05.jpg" alt="Brown Jacket" loading="lazy">
+          <div class="product-info">
+            <p>Brown Jacket</p>
+            <p class="price">₹999</p>
+          </div>
+        </div>
+        <div class="product-card" data-name="White Sneakers" data-price="₹899" data-desc="Comfortable and trendy white sneakers for daily wear.">
+          <img src="https://i.pinimg.com/736x/83/35/20/833520c0956fa7e47e56c4beb38fd864.jpg" alt="White Sneakers" loading="lazy">
+          <div class="product-info">
+            <p>White Sneakers</p>
+            <p class="price">₹899</p>
+          </div>
+        </div>
+        <div class="product-card" data-name="Casual Shirt" data-price="₹599" data-desc="Soft cotton shirt suitable for all occasions.">
+          <img src="https://i.pinimg.com/1200x/f4/8c/ad/f48cadf7b18419b238820eeeda3f9159.jpg" alt="Casual Shirt" loading="lazy">
+          <div class="product-info">
+            <p>Casual Shirt</p>
+            <p class="price">₹599</p>
+          </div>
+        </div>
+        <div class="product-card" data-name="Denim Jeans" data-price="₹799" data-desc="Classic blue jeans with a comfortable fit.">
+          <img src="https://i.pinimg.com/736x/8d/2c/b0/8d2cb041dc8f468ab0b81181d83c0070.jpg" alt="Denim Jeans" loading="lazy">
+          <div class="product-info">
+            <p>Denim Jeans</p>
+            <p class="price">₹799</p>
+          </div>
+        </div>
+        <div class="product-card" data-name="Leather Bag" data-price="₹1199" data-desc="Premium brown leather bag for travel or office.">
+          <img src="https://i.pinimg.com/1200x/a4/b5/d8/a4b5d881950c70e234ade75ef45b6357.jpg" alt="Leather Bag" loading="lazy">
+          <div class="product-info">
+            <p>Leather Bag</p>
+            <p class="price">₹1199</p>
+          </div>
+        </div>
+        <div class="product-card" data-name="Black Hoodie" data-price="₹749" data-desc="Comfy black hoodie made from soft cotton fleece.">
+          <img src="https://i.pinimg.com/1200x/24/83/64/248364ca2118113785cd023e64f6db91.jpg" alt="Black Hoodie" loading="lazy">
+          <div class="product-info">
+            <p>Black Hoodie</p>
+            <p class="price">₹749</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2023 ShopSwipe. <a href="#">About</a> | <a href="#">Contact</a></p>
+    </footer>
+  </div>
+
+  <!-- Expanded Product Modal -->
+  <div class="product-expanded hidden" id="productExpanded">
+    <button class="close-btn" id="closeExpanded" aria-label="Close modal">✖</button>
+    <img id="expandedImg" src="" alt="Product image">
+    <h3 id="expandedName"></h3>
+    <p id="expandedPrice"></p>
+    <p id="expandedDesc"></p>
+    <p>Available Sizes: S, M, L, XL</p>
+    <p>Reviews: ★★★★☆</p>
+    <div class="modal-buttons">
+      <button id="addToCartBtn" class="modal-btn cart-btn">Add to Cart</button>
+      <button id="addToWishlistBtn" class="modal-btn wishlist-btn">Add to Wishlist</button>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal hidden" id="cartModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeCart" aria-label="Close cart">✖</button>
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <div id="cartSummary" class="hidden">
+        <p>Total Items: <span id="totalItems">0</span></p>
+        <p>Total Price: ₹<span id="totalPrice">0</span></p>
+        <button id="proceedToBuyBtn" class="proceed-btn">Proceed to Buy</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="checkout-modal hidden" id="checkoutModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeCheckout" aria-label="Close checkout">✖</button>
+      <h3>Checkout</h3>
+      <div id="checkoutSummary">
+        <p>Total Items: <span id="checkoutTotalItems">0</span></p>
+        <p>Total Price: ₹<span id="checkoutTotalPrice">0</span></p>
+        <button id="finalProceedBtn" class="proceed-btn">Proceed</button>
+      </div>
+      <form id="addressForm" class="hidden">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <label for="contact">Contact Number:</label>
+        <input type="tel" id="contact" required>
+        <button type="submit" class="proceed-btn">Complete Purchase</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- AI Chatbot -->
+  <div class="chatbot-container hidden" id="chatbotContainer">
+    <div class="chat-header">
+      <span>🧠 ShopSwipe AI</span>
+      <button id="closeChat" aria-label="Close chatbot">✖</button>
+    </div>
+    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Ask me about styles..." aria-label="Chat input" />
+      <button id="sendBtn" aria-label="Send message">Send</button>
+    </div>
+  </div>
+  <div class="chat-toggle" id="chatToggle" aria-label="Open chatbot">💬</div>
+
+  <!-- AI Recommendation Popup -->
+  <div class="ai-recommendation hidden" id="aiRecommendation">
+    <p id="recommendationText"></p>
+    <button id="closeRecommendation" aria-label="Close recommendation">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
